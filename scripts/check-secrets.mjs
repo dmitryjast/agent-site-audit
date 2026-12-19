@@ -13,8 +13,10 @@ const PATTERNS = [
   ['GitHub token', /\b(?:ghp|gho|ghs|ghu)_[A-Za-z0-9]{36}\b|github_pat_[A-Za-z0-9_]{40,}/],
   ['AWS access key', /\bAKIA[0-9A-Z]{16}\b/],
   ['private key', /-----BEGIN [A-Z ]*PRIVATE KEY-----/],
-  ['database URL with a password', /postgres(?:ql)?:\/\/[^:\s/]+:[^@\s]+@/],
-  ['filled-in secret in an env file', /^[A-Z0-9_]*(?:KEY|TOKEN|SECRET|PASSWORD)=\S+/m],
+  // Placeholders such as USER:PASSWORD@, :***@, :<password>@ or :${DB_PASS}@ are fine
+  ['database URL with a password', /postgres(?:ql)?:\/\/[^:\s/]+:(?!(?:PASSWORD|PASS|password|\*+|<[^>@]*>|\$\{?[A-Z_]+\}?)@)[^@\s]+@/],
+  // Placeholders such as YOUR_SECRET_HERE, CHANGE_ME, <token> or sk-ant-... are fine
+  ['filled-in secret in an env file', /^[A-Z0-9_]*(?:KEY|TOKEN|SECRET|PASSWORD)=(?!(?:YOUR_[A-Z_]*|CHANGE_?ME|<[^>]*>|\.{3}|x+|sk-ant-\.{3})\s*$)\S+/m],
 ]
 
 const files = execFileSync('git', ['ls-files', '-z', '--cached', '--others', '--exclude-standard'])

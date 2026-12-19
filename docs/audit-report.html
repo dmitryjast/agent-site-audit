@@ -1,0 +1,98 @@
+<!doctype html>
+<!--
+  Source of docs/audit-report.png (README). Re-shoot: npm run screenshot -- docs/audit-report.html 760 2427 1.5
+  The email renderAuditReport() wrote for one real, unedited report: analyzeSite() with claude-haiku-5-5,
+  reasoning medium, on the recorded DigitalAgency homepage (evals/fixtures/digitalagency/en.json,
+  tools replayed), 2026-12-19, 19.7 s, $0.0043. Sender brand: Acme Studio (fictional), demo colour.
+  Rules: STRUCTURE.md, "Screenshots".
+-->
+
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Your website audit: digitalagency.test</title></head>
+<body style="margin:0;padding:0;background:#ffffff">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:24px 12px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;font-family:Arial,Helvetica,sans-serif"><tr><td>
+  <div style="font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#ff7a59;font-weight:bold">Acme Studio · Website audit</div>
+  <h1 style="font-size:26px;color:#111111;margin:6px 0 0;word-break:break-all">digitalagency.test</h1>
+
+  <h2 style="font-size:17px;color:#111111;margin:24px 0 0">Summary</h2>
+  <p style="font-size:15px;color:#111111;margin:8px 0 0;line-height:1.55">DigitalAgency is a small web development and AI automation agency that builds websites, online stores, custom web apps and automations for service businesses, with fixed price ranges published on the site. Its main weakness is that the homepage headline is vague and the site shows no phone number, even though its own capabilities page says many enquiries arrive by phone.</p>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:18px 0 0"><tr>
+      <td style="padding:6px 0;border-bottom:1px solid #e4e4e4;font-size:15px;color:#111111">🟡&nbsp; Positioning</td>
+      <td style="padding:6px 0;border-bottom:1px solid #e4e4e4;font-size:14px;color:#a16207;text-align:right">Needs work</td>
+    </tr><tr>
+      <td style="padding:6px 0;border-bottom:1px solid #e4e4e4;font-size:15px;color:#111111">🟢&nbsp; SEO basics</td>
+      <td style="padding:6px 0;border-bottom:1px solid #e4e4e4;font-size:14px;color:#15803d;text-align:right">Good</td>
+    </tr><tr>
+      <td style="padding:6px 0;border-bottom:1px solid #e4e4e4;font-size:15px;color:#111111">🟢&nbsp; Mobile</td>
+      <td style="padding:6px 0;border-bottom:1px solid #e4e4e4;font-size:14px;color:#15803d;text-align:right">Good</td>
+    </tr><tr>
+      <td style="padding:6px 0;border-bottom:1px solid #e4e4e4;font-size:15px;color:#111111">🟢&nbsp; Speed</td>
+      <td style="padding:6px 0;border-bottom:1px solid #e4e4e4;font-size:14px;color:#15803d;text-align:right">Good</td>
+    </tr><tr>
+      <td style="padding:6px 0;border-bottom:1px solid #e4e4e4;font-size:15px;color:#111111">🟡&nbsp; Conversion and trust</td>
+      <td style="padding:6px 0;border-bottom:1px solid #e4e4e4;font-size:14px;color:#a16207;text-align:right">Needs work</td>
+    </tr></table>
+
+  <h2 style="font-size:17px;color:#111111;margin:26px 0 0">Top priorities</h2><ol style="margin:8px 0 0;padding-left:22px"><li style="font-size:15px;color:#111111;margin:0 0 6px;line-height:1.5">Add a visible phone number in the header, footer and contact area.</li><li style="font-size:15px;color:#111111;margin:0 0 6px;line-height:1.5">Rewrite the homepage H1 so it names the service and the buyer in plain words.</li><li style="font-size:15px;color:#111111;margin:0 0 6px;line-height:1.5">Back up or remove the homepage outcome numbers (-70%, &lt;2min, 0 enquiries lost) to match the work page&#39;s rule on measured results.</li></ol>
+  <h2 style="font-size:17px;color:#111111;margin:22px 0 0">What already works</h2><ul style="margin:8px 0 0;padding-left:22px"><li style="font-size:15px;color:#111111;margin:0 0 6px;line-height:1.5">Prices are published up front: the homepage lists six modules with price ranges, and the capabilities page gives a &#39;from&#39; price, timeline and a &#39;Not included&#39; list for each service.</li><li style="font-size:15px;color:#111111;margin:0 0 6px;line-height:1.5">Mobile speed is strong: check_speed returned a performance score of 100, LCP of 1.1 s, CLS of 0 and TBT of 0 ms.</li><li style="font-size:15px;color:#111111;margin:0 0 6px;line-height:1.5">Technical basics are in place: one H1, canonical URL, hreflang for English and Spanish, valid HTTPS certificate with 94 days left, http redirects to https, and a sitemap with 44 URLs listed in robots.txt.</li></ul>
+
+  <h2 style="font-size:17px;color:#111111;margin:30px 0 0;padding-top:18px;border-top:2px solid #111111">Details by area</h2>
+  <div style="margin:28px 0 0">
+      <h3 style="font-size:18px;color:#111111;margin:0">🟡&nbsp; Positioning
+        <span style="font-size:13px;font-weight:normal;color:#a16207">· Needs work</span></h3>
+      <p style="font-size:14px;color:#111111;margin:8px 0 0;line-height:1.5">The first lines say what the agency does (web development, AI and automation for service companies), but the main headline is abstract and does not name a service or a buyer.</p>
+      <div style="margin:14px 0 0;padding:12px 14px;border-left:3px solid #ff7a59;background:#f6f7fb">
+              <div style="font-size:15px;font-weight:bold;color:#111111">Main headline is abstract</div>
+              <div style="font-size:12px;color:#5c5c5c;margin:2px 0 8px">Medium impact</div>
+              <div style="font-size:14px;color:#111111;margin:0 0 6px"><b>What we saw:</b> The only H1 is &#39;Manual work, rebuilt as systems.&#39; and the next line is the first clear description of the services</div>
+              <div style="font-size:14px;color:#111111"><b>What to do:</b> Replace the H1 with a plain promise for a named buyer, for example &#39;Websites, booking and AI replies for service businesses&#39; and move the slogan to a subheading.</div>
+            </div>
+    </div><div style="margin:28px 0 0">
+      <h3 style="font-size:18px;color:#111111;margin:0">🟢&nbsp; SEO basics
+        <span style="font-size:13px;font-weight:normal;color:#15803d">· Good</span></h3>
+      <p style="font-size:14px;color:#111111;margin:8px 0 0;line-height:1.5">The homepage has the core technical signals: canonical, structured data (ProfessionalService and WebSite), hreflang, valid HTTPS and a sitemap. Only a small title issue was found.</p>
+      <div style="margin:14px 0 0;padding:12px 14px;border-left:3px solid #ff7a59;background:#f6f7fb">
+              <div style="font-size:15px;font-weight:bold;color:#111111">Page title is longer than search results usually show</div>
+              <div style="font-size:12px;color:#5c5c5c;margin:2px 0 8px">Low impact</div>
+              <div style="font-size:14px;color:#111111;margin:0 0 6px"><b>What we saw:</b> titleLength is 71 on the homepage</div>
+              <div style="font-size:14px;color:#111111"><b>What to do:</b> Shorten the title to about 60 characters, keeping the brand name and the main service, for example &#39;DigitalAgency: Web development and AI automation for services&#39;.</div>
+            </div>
+    </div><div style="margin:28px 0 0">
+      <h3 style="font-size:18px;color:#111111;margin:0">🟢&nbsp; Mobile
+        <span style="font-size:13px;font-weight:normal;color:#15803d">· Good</span></h3>
+      <p style="font-size:14px;color:#111111;margin:8px 0 0;line-height:1.5">The page has a proper viewport setting and the measured mobile experience is fast and stable. No mobile problems appear in the data.</p>
+      <p style="font-size:14px;color:#5c5c5c;margin:10px 0 0">No problems found in this area.</p>
+    </div><div style="margin:28px 0 0">
+      <h3 style="font-size:18px;color:#111111;margin:0">🟢&nbsp; Speed
+        <span style="font-size:13px;font-weight:normal;color:#15803d">· Good</span></h3>
+      <p style="font-size:14px;color:#111111;margin:8px 0 0;line-height:1.5">Mobile lab measurements from PageSpeed are all in the good range: performance 100, LCP 1.1 s, TBT 0 ms, CLS 0. Real-user data was not available.</p>
+      <p style="font-size:14px;color:#5c5c5c;margin:10px 0 0">No problems found in this area.</p>
+    </div><div style="margin:28px 0 0">
+      <h3 style="font-size:18px;color:#111111;margin:0">🟡&nbsp; Conversion and trust
+        <span style="font-size:13px;font-weight:normal;color:#a16207">· Needs work</span></h3>
+      <p style="font-size:14px;color:#111111;margin:8px 0 0;line-height:1.5">Visitors can reach the agency by email and WhatsApp and find privacy, cookies and terms links, but there is no phone number and the homepage shows outcome numbers with no source.</p>
+      <div style="margin:14px 0 0;padding:12px 14px;border-left:3px solid #ff7a59;background:#f6f7fb">
+              <div style="font-size:15px;font-weight:bold;color:#111111">No phone number on any page checked</div>
+              <div style="font-size:12px;color:#5c5c5c;margin:2px 0 8px">Medium impact</div>
+              <div style="font-size:14px;color:#111111;margin:0 0 6px"><b>What we saw:</b> contacts.phone is false on the homepage, and contacts.phone is false on /capabilities and /work; email and WhatsApp are true</div>
+              <div style="font-size:14px;color:#111111"><b>What to do:</b> Add a clickable phone number in the header and footer and on the contact area, so buyers who prefer calling, as the capabilities page itself says many do, can reach you directly.</div>
+            </div><div style="margin:14px 0 0;padding:12px 14px;border-left:3px solid #ff7a59;background:#f6f7fb">
+              <div style="font-size:15px;font-weight:bold;color:#111111">Outcome numbers are not backed by evidence</div>
+              <div style="font-size:12px;color:#5c5c5c;margin:2px 0 8px">Medium impact</div>
+              <div style="font-size:14px;color:#111111;margin:0 0 6px"><b>What we saw:</b> Homepage shows &#39;−70%&#39; time spent re-typing, &#39;&lt;2min&#39; first response, &#39;100%&#39; senior engineering and &#39;0&#39; enquiries lost, labelled &#39;typical project outcomes&#39;, while the /work page says &#39;Results only where they were actually measured&#39;</div>
+              <div style="font-size:14px;color:#111111"><b>What to do:</b> Either name the project and measurement behind each number, or label them as targets or remove them, so the claims match the rule stated on the work page.</div>
+            </div>
+    </div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:32px 0 0;background:#f3f4fd;border-radius:10px"><tr><td style="padding:22px 22px 24px">
+    <div style="font-size:18px;font-weight:bold;color:#111111">Need a hand with this?</div>
+    <p style="font-size:15px;color:#111111;margin:8px 0 0;line-height:1.55">You don&#39;t have to fix it all yourself. Acme Studio&#39;s specialists can take care of everything in this report, from quick fixes to a full rebuild.</p>
+    <p style="font-size:15px;color:#111111;margin:8px 0 18px;line-height:1.55">Write to us at <a href="mailto:hello@acme-studio.example" style="color:#ff7a59;font-weight:bold">hello@acme-studio.example</a>, we usually answer within 24 hours.</p>
+    <a href="https://acme-studio.example/#contact" style="display:inline-block;background:#ff7a59;color:#ffffff;font-size:15px;font-weight:bold;text-decoration:none;padding:12px 22px;border-radius:8px">Start a project →</a>
+  </td></tr></table>
+  <p style="font-size:12px;color:#5c5c5c;margin:16px 0 0;line-height:1.5;border-top:1px solid #e4e4e4;padding-top:12px">This report was generated automatically by an AI system from public data of the website (the homepage, up to two inner pages and technical checks). It may contain mistakes, is provided free of charge for information only and is not professional advice. Check before acting on it.
+    <a href="https://acme-studio.example/terms" style="color:#5c5c5c">Terms of service</a>.</p>
+</td></tr></table>
+</td></tr></table>
+</body></html>

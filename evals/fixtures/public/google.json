@@ -1,0 +1,303 @@
+{
+  "url": "https://google.com",
+  "recordedAt": "2026-12-15T10:59:38.216Z",
+  "page": {
+    "http": {
+      "requestedUrl": "https://google.com",
+      "finalUrl": "https://www.google.com/",
+      "status": 200,
+      "redirected": true,
+      "https": true,
+      "htmlKB": 89
+    },
+    "lang": "es",
+    "title": "Google",
+    "titleLength": 6,
+    "metaDescription": "Google.es permite acceder a la informaci�n mundial en castellano, catal�n, gallego, euskara e ingl�s.",
+    "metaDescriptionLength": 101,
+    "canonical": null,
+    "viewport": null,
+    "robotsMeta": "noodp,",
+    "hreflang": [],
+    "og": {
+      "title": null,
+      "image": null
+    },
+    "structuredDataTypes": [],
+    "tech": [],
+    "consent": {
+      "tool": null,
+      "trackers": []
+    },
+    "h1Count": 0,
+    "headings": [],
+    "links": {
+      "internal": 10,
+      "external": 4,
+      "internalSample": [
+        "https://www.google.com/intl/es/ads/",
+        "https://www.google.com/intl/es/about.html",
+        "https://www.google.com/intl/es/policies/privacy/",
+        "https://www.google.com/intl/es/policies/terms/"
+      ]
+    },
+    "contacts": {
+      "phone": false,
+      "email": false,
+      "whatsapp": false
+    },
+    "forms": 1,
+    "legal": {
+      "privacy": true,
+      "cookies": false,
+      "terms": true
+    },
+    "images": {
+      "total": 1,
+      "missingAlt": 0
+    },
+    "assets": {
+      "scripts": 0,
+      "stylesheets": 1
+    },
+    "wordCount": 30,
+    "text": "Gmail\nIm�genes\nIniciar sesi�n\nB�squeda avanzada\nOfrecido por Google en: catal� galego euskara\nPublicidad Soluciones Empresariales Todo acerca de Google Google.es\n© 2026 - Privacidad - T�rminos\nAplicaciones de Google"
+  },
+  "tools": {
+    "check_robots": {
+      "found": true,
+      "blocksWholeSite": false,
+      "aiCrawlersBlocked": [],
+      "disallowForAll": [
+        "/search",
+        "/sdch",
+        "/groups",
+        "/index.html?",
+        "/?",
+        "/goto?",
+        "/?hl=*&",
+        "/?hl=*&*&gws_rd=ssl",
+        "/imgres",
+        "/u/"
+      ],
+      "sitemaps": [
+        "https://www.google.com/sitemap.xml"
+      ]
+    },
+    "check_sitemap": {
+      "found": true,
+      "url": "https://www.google.com/sitemap.xml",
+      "listedInRobots": true,
+      "type": "index",
+      "childSitemaps": 24,
+      "urlsInFirstChild": 166
+    },
+    "check_https": {
+      "certificateValid": true,
+      "certificateError": null,
+      "issuer": "Google Trust Services",
+      "expires": "2027-02-22",
+      "daysLeft": 68,
+      "httpRedirectsToHttps": false
+    },
+    "check_speed": {
+      "measured": true,
+      "strategy": "mobile",
+      "performanceScore": 99,
+      "lab": {
+        "firstContentfulPaint": {
+          "value": "1.2 s",
+          "rating": "good"
+        },
+        "largestContentfulPaint": {
+          "value": "2.1 s",
+          "rating": "good"
+        },
+        "totalBlockingTime": {
+          "value": "0 ms",
+          "rating": "good"
+        },
+        "cumulativeLayoutShift": {
+          "value": "0",
+          "rating": "good"
+        },
+        "speedIndex": {
+          "value": "1.2 s",
+          "rating": "good"
+        }
+      },
+      "realUsers": {
+        "overall": "needs_improvement",
+        "lcpMs": {
+          "value": 1671,
+          "rating": "good"
+        },
+        "cls": {
+          "value": 0.05,
+          "rating": "good"
+        },
+        "inpMs": {
+          "value": 250,
+          "rating": "needs_improvement"
+        }
+      },
+      "biggestSavings": []
+    },
+    "load_inner_page": {
+      "https://www.google.com/intl/es/ads/": {
+        "url": "https://business.google.com/en-all/google-ads/?ucbcb=1",
+        "status": 200,
+        "title": "Reach Customers Across YouTube & Search - Google Ads",
+        "metaDescriptionLength": 134,
+        "h1Count": 3,
+        "headings": [
+          {
+            "level": 2,
+            "text": "Want to create a new Google Ads account?"
+          },
+          {
+            "level": 1,
+            "text": "Win customers from discovery to decision"
+          },
+          {
+            "level": 1,
+            "text": "Drive sales, Stand out, Be found, Show up, with Google Ads"
+          },
+          {
+            "level": 2,
+            "text": "Drive sales"
+          },
+          {
+            "level": 2,
+            "text": "Stand out"
+          },
+          {
+            "level": 2,
+            "text": "Be found"
+          },
+          {
+            "level": 2,
+            "text": "Show up"
+          },
+          {
+            "level": 2,
+            "text": "Results for every goal, with Google Ads"
+          },
+          {
+            "level": 2,
+            "text": "Get the quality leads your business needs"
+          },
+          {
+            "level": 2,
+            "text": "Skip the gamble. Sell with Google."
+          },
+          {
+            "level": 2,
+            "text": "Create demand across Google and YouTube"
+          },
+          {
+            "level": 2,
+            "text": "Drive installs, build loyalty"
+          }
+        ],
+        "contacts": {
+          "phone": false,
+          "email": false,
+          "whatsapp": false
+        },
+        "forms": 0,
+        "wordCount": 1536,
+        "text": "New to Google Ads? Choose an offer to earn up to {$ion-cyo-award-amount--max} in ad credit and jumpstart your first campaign.\nChoose now\narrow_downward\nYour {$ion-cyo-award-amount} in ad credit awaits. Sign up and complete billing setup to redeem your offer. Terms apply .\nClaim now\narrow_forward\nWin customers from discovery to decision\nYour next customers are already exploring on YouTube and searching on Google. Make sure your business is the one they find.\nStart now search_spark Chat with Google Ads\nPlay animation Pause animation\nplay_arrow pause\nGreen headphones\nMusic shop\nBuy now\nHeadphones\nDrive sales, Stand out, Be found, Show up, with Google Ads\nDrive sales\nStand out\nBe found\nShow up\nwith Google Ads\nPlay animation\nPause animation\nWhatever your business goal, drive better results with Performance Max.\nStart now\nChat with Google Ads\nResults for every goal, with Google Ads\nLead Generation\nSales\nBrand Awareness\nApp Promotion\nGet the quality leads your business needs\nWhether they’re watching a “how-to” on YouTube or searching for a local expert, Google Ads finds the people who need your products or services. Turn their interest into phone calls, site visits, or form fills from customers who are ready to talk, capturing high-quality leads that drive measurable growth.\nGenerate more leads\nSkip the gamble. Sell with Google.\nMillions of people rely on Google and YouTube to discover, research, and decide on their next purchase. Our AI-powered campaigns analyse real-time signals from Search, Maps, YouTube and more to predict who is ready to buy, ensuring every ad dollar you spend drives sales.\nUnlock more sales\nCreate demand across Google and YouTube\nThe best time to reach a customer is before their mind is made up. Use Google and YouTube to share your story alongside the topics and creators your customers already love. When you build brand awareness on our surfaces, you’re not just another ad in a feed; you become a brand they recognise, trust, and ultimately choose.\nDrive brand awareness\nDrive installs, build loyalty\nReach your next power user the moment they need your app. Our AI-powered campaigns find the people most likely to drive growth for your business, whether you are acquiring new app users or re-engaging existing users. We do the heavy lifting to scale your reach across YouTube, Google Play, Search, and more.\nPromote your app\nChoose a sign-up offer to jumpstart your first campaign\nSelect an offer that fits your monthly budget and sign up when ready."
+      },
+      "https://www.google.com/intl/es/about.html": {
+        "url": "https://about.google/",
+        "status": 200,
+        "title": "About Google: Our products, technology and company information - About Google",
+        "metaDescriptionLength": 144,
+        "h1Count": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Stay steps ahead with the new Gemini agent"
+          },
+          {
+            "level": 2,
+            "text": "What the world searched for in 2026"
+          },
+          {
+            "level": 2,
+            "text": "Google around the globe"
+          },
+          {
+            "level": 2,
+            "text": "14 of the top Nano Banana trends"
+          },
+          {
+            "level": 3,
+            "text": "Get the latest news from Google in your inbox"
+          },
+          {
+            "level": 2,
+            "text": "Footer links"
+          },
+          {
+            "level": 3,
+            "text": "Resources"
+          },
+          {
+            "level": 3,
+            "text": "Outreach and initiatives"
+          },
+          {
+            "level": 3,
+            "text": "Research and technology"
+          },
+          {
+            "level": 3,
+            "text": "More about us"
+          }
+        ],
+        "contacts": {
+          "phone": false,
+          "email": false,
+          "whatsapp": false
+        },
+        "forms": 0,
+        "wordCount": 187,
+        "text": "Stay steps ahead with the new Gemini agent\nGet a morning rundown, timely nudges, and help with errands in one ongoing chat. Plus, Gemini Live can now take on tasks for you.\nSee how\nPlay silent looping video Pause silent looping video\nExplore our products and features across Search, Google Workspace, and more\nLearn all about our leading AI models — and discover their capabilities\nSee how we’re tackling some of the most challenging problems in computer science\nLink to Youtube Video (visible only when JS is disabled)\nWhat the world searched for in 2026\nFrom global sports to everyday questions, Year in Search looks back at what sparked our curiosity.\nDive in\nGoogle around the globe\nLearn about Google's work and impact around the world.\nExplore\n14 of the top Nano Banana trends\nSee what people created with our image model this year — from miniature worlds and color-graded photos, to travel posters and 3D balloon letters.\nCheck them out\nGet the latest news from Google in your inbox\nSign up to receive top stories from the week — from product announcements, to everyday tips.\nSubscribe"
+      },
+      "https://www.google.com/intl/es/policies/privacy/": {
+        "url": "https://www.google.com/intl/es/policies/privacy/",
+        "status": 200,
+        "title": null,
+        "metaDescriptionLength": 0,
+        "h1Count": 0,
+        "headings": [],
+        "contacts": {
+          "phone": false,
+          "email": false,
+          "whatsapp": false
+        },
+        "forms": 0,
+        "wordCount": 1,
+        "text": "https://policies.google.com/privacy?hl=es"
+      },
+      "https://www.google.com/intl/es/policies/terms/": {
+        "url": "https://www.google.com/intl/es/policies/terms/",
+        "status": 200,
+        "title": null,
+        "metaDescriptionLength": 0,
+        "h1Count": 0,
+        "headings": [],
+        "contacts": {
+          "phone": false,
+          "email": false,
+          "whatsapp": false
+        },
+        "forms": 0,
+        "wordCount": 1,
+        "text": "https://policies.google.com/terms?hl=es"
+      }
+    }
+  }
+}

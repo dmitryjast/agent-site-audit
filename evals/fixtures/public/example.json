@@ -1,0 +1,125 @@
+{
+  "url": "https://example.com",
+  "recordedAt": "2026-12-15T10:58:45.920Z",
+  "page": {
+    "http": {
+      "requestedUrl": "https://example.com",
+      "finalUrl": "https://example.com/",
+      "status": 200,
+      "redirected": false,
+      "https": true,
+      "htmlKB": 1
+    },
+    "lang": "en",
+    "title": "Example Domain",
+    "titleLength": 14,
+    "metaDescription": null,
+    "metaDescriptionLength": 0,
+    "canonical": null,
+    "viewport": "width=device-width,initial-scale=1",
+    "robotsMeta": null,
+    "hreflang": [],
+    "og": {
+      "title": null,
+      "image": null
+    },
+    "structuredDataTypes": [],
+    "tech": [],
+    "consent": {
+      "tool": null,
+      "trackers": []
+    },
+    "h1Count": 0,
+    "headings": [],
+    "links": {
+      "internal": 0,
+      "external": 0,
+      "internalSample": []
+    },
+    "contacts": {
+      "phone": false,
+      "email": false,
+      "whatsapp": false
+    },
+    "forms": 0,
+    "legal": {
+      "privacy": false,
+      "cookies": false,
+      "terms": false
+    },
+    "images": {
+      "total": 0,
+      "missingAlt": 0
+    },
+    "assets": {
+      "scripts": 1,
+      "stylesheets": 0
+    },
+    "wordCount": 25,
+    "text": "This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes."
+  },
+  "tools": {
+    "check_robots": {
+      "found": false,
+      "status": 404
+    },
+    "check_sitemap": {
+      "found": false,
+      "url": "https://example.com/sitemap.xml",
+      "status": 404,
+      "listedInRobots": false
+    },
+    "check_https": {
+      "certificateValid": true,
+      "certificateError": null,
+      "issuer": "SSL Corporation",
+      "expires": "2027-02-22",
+      "daysLeft": 69,
+      "httpRedirectsToHttps": false
+    },
+    "check_speed": {
+      "measured": true,
+      "strategy": "mobile",
+      "performanceScore": 100,
+      "lab": {
+        "firstContentfulPaint": {
+          "value": "0.8 s",
+          "rating": "good"
+        },
+        "largestContentfulPaint": {
+          "value": "0.9 s",
+          "rating": "good"
+        },
+        "totalBlockingTime": {
+          "value": "0 ms",
+          "rating": "good"
+        },
+        "cumulativeLayoutShift": {
+          "value": "0",
+          "rating": "good"
+        },
+        "speedIndex": {
+          "value": "0.8 s",
+          "rating": "good"
+        }
+      },
+      "realUsers": {
+        "overall": "good",
+        "lcpMs": {
+          "value": 1147,
+          "rating": "good"
+        },
+        "cls": {
+          "value": 0,
+          "rating": "good"
+        },
+        "inpMs": {
+          "value": 78,
+          "rating": "good"
+        }
+      },
+      "biggestSavings": []
+    },
+    "load_inner_page": {}
+  }
+}

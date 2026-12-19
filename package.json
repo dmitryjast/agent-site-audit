@@ -1,0 +1,65 @@
+{
+  "name": "agent-site-audit",
+  "version": "1.1.0",
+  "description": "AI agent that audits a small-business website and writes a plain-language report: SEO, speed, mobile, positioning and conversion.",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./report": {
+      "types": "./dist/report.d.ts",
+      "import": "./dist/report.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "prepare": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check:secrets": "node scripts/check-secrets.mjs",
+    "check": "npm run check:secrets && npm run typecheck && npm test && npm run build",
+    "try": "tsx --env-file-if-exists=.env examples/cli/run.ts",
+    "eval:reports": "tsx --env-file-if-exists=.env evals/reports/run.ts",
+    "eval:regrade": "tsx evals/reports/regrade.ts",
+    "eval:record": "tsx --env-file-if-exists=.env evals/fixtures/record.ts",
+    "screenshot": "node scripts/screenshot.mjs"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.120",
+    "@ai-sdk/openai": "^4.0.134",
+    "ai": "^7.1.5",
+    "cheerio": "^1.2.0",
+    "undici": "^7.30.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.9",
+    "tsup": "^8.5.0",
+    "tsx": "^4.23.15",
+    "typescript": "~5.7.3",
+    "vitest": "^4.0.18"
+  },
+  "keywords": [
+    "ai-agent",
+    "llm",
+    "seo-audit",
+    "website-audit",
+    "vercel-ai-sdk",
+    "tool-calling",
+    "evals"
+  ]
+}

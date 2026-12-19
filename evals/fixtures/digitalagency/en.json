@@ -1,0 +1,825 @@
+{
+  "url": "https://digitalagency.test",
+  "recordedAt": "2026-12-15T10:59:07.034Z",
+  "page": {
+    "http": {
+      "requestedUrl": "https://digitalagency.test",
+      "finalUrl": "https://digitalagency.test/",
+      "status": 200,
+      "redirected": false,
+      "https": true,
+      "htmlKB": 157
+    },
+    "lang": "en",
+    "title": "DigitalAgency — Web development, AI & automation for service businesses",
+    "titleLength": 71,
+    "metaDescription": "Websites and online stores that convert, custom web apps that replace spreadsheets, and AI automation that answers enquiries in minutes. Transparent pricing.",
+    "metaDescriptionLength": 157,
+    "canonical": "https://digitalagency.test",
+    "viewport": "width=device-width, initial-scale=1",
+    "robotsMeta": null,
+    "hreflang": [
+      {
+        "lang": "en",
+        "href": "https://digitalagency.test"
+      },
+      {
+        "lang": "es",
+        "href": "https://digitalagency.test/es"
+      },
+      {
+        "lang": "x-default",
+        "href": "https://digitalagency.test"
+      }
+    ],
+    "og": {
+      "title": "DigitalAgency — Web development, AI & automation for service businesses",
+      "image": "https://digitalagency.test/en/opengraph-image-kqgmn0?aea5154b5292b903"
+    },
+    "structuredDataTypes": [
+      "ProfessionalService",
+      "WebSite"
+    ],
+    "tech": [
+      "Next.js"
+    ],
+    "consent": {
+      "tool": "custom banner",
+      "trackers": [
+        "Google Analytics"
+      ]
+    },
+    "h1Count": 1,
+    "headings": [
+      {
+        "level": 1,
+        "text": "Manual work, rebuilt as systems."
+      },
+      {
+        "level": 2,
+        "text": "Six modules, transparent pricing"
+      },
+      {
+        "level": 3,
+        "text": "Corporate websites"
+      },
+      {
+        "level": 3,
+        "text": "E-commerce"
+      },
+      {
+        "level": 3,
+        "text": "Custom web apps"
+      },
+      {
+        "level": 3,
+        "text": "AI & automation"
+      },
+      {
+        "level": 3,
+        "text": "Redesign"
+      },
+      {
+        "level": 3,
+        "text": "Support"
+      },
+      {
+        "level": 2,
+        "text": "The jobs nobody should still do by hand"
+      },
+      {
+        "level": 3,
+        "text": "Multilingual auto-reply"
+      },
+      {
+        "level": 3,
+        "text": "Document & invoice intake"
+      },
+      {
+        "level": 3,
+        "text": "Review harvesting"
+      },
+      {
+        "level": 2,
+        "text": "What digitalisation actually changes"
+      },
+      {
+        "level": 2,
+        "text": "Projects already live"
+      },
+      {
+        "level": 3,
+        "text": "Nora Vance"
+      },
+      {
+        "level": 3,
+        "text": "Costa Reformas"
+      },
+      {
+        "level": 3,
+        "text": "BizForum"
+      },
+      {
+        "level": 3,
+        "text": "Lumen Line"
+      },
+      {
+        "level": 2,
+        "text": "Four steps, no discovery theatre"
+      },
+      {
+        "level": 3,
+        "text": "Scope & price"
+      },
+      {
+        "level": 3,
+        "text": "Structure"
+      },
+      {
+        "level": 3,
+        "text": "Build in the open"
+      },
+      {
+        "level": 3,
+        "text": "Handover"
+      },
+      {
+        "level": 2,
+        "text": "Real engineering built to move businesses forward"
+      },
+      {
+        "level": 2,
+        "text": "Tell us what you need built"
+      }
+    ],
+    "links": {
+      "internal": 38,
+      "external": 7,
+      "internalSample": [
+        "https://digitalagency.test/es",
+        "https://digitalagency.test/",
+        "https://digitalagency.test/capabilities",
+        "https://digitalagency.test/automation",
+        "https://digitalagency.test/work",
+        "https://digitalagency.test/process",
+        "https://digitalagency.test/agency",
+        "https://digitalagency.test/blog",
+        "https://digitalagency.test/privacy-policy",
+        "https://digitalagency.test/cookies-policy",
+        "https://digitalagency.test/terms-of-service"
+      ]
+    },
+    "contacts": {
+      "phone": false,
+      "email": true,
+      "whatsapp": true
+    },
+    "forms": 0,
+    "legal": {
+      "privacy": true,
+      "cookies": true,
+      "terms": true
+    },
+    "images": {
+      "total": 5,
+      "missingAlt": 0
+    },
+    "assets": {
+      "scripts": 10,
+      "stylesheets": 3
+    },
+    "wordCount": 922,
+    "text": "Web development / AI / automation\nManual work,\nrebuilt as\nsystems.\nDigitalAgency builds the digital layer for service companies: sites and storefronts that convert, custom web apps that replace your spreadsheets, AI that replies in minutes not days, and integrations that kill the copy-paste between your tools.\nGet your free project audit See the works ↗\nLead pipelineAutomatic — runs for every real enquiry.running\n01\nWhatsApp enquiry arrives\nsource: whatsapp_business\n✓\n02\nAI reads and drafts a reply in the customer's language\nopenai · language detected: de\n✓1.2s\n03\nQuote created automatically\nquote.generate · pdf attached\n✓0.6s\n04\nCustomer record saved automatically\ncrm.deal.create\n✓0.4s\n05\nYou approve and send — from your phone\nhuman_in_the_loop: true\nmanual steps removed: 6reply: minutes, not days\nReact\nNext.js\nNest\nAWS\nOpenAI\nLaravel\nDocker\nStripe\nGoogle\nWhatsApp Business API\n01 / capabilities\nSix modules, transparent pricing\nEach ships standalone or as part of a wider digitalisation roadmap. Fixed scope, fixed price — support and retainers available when you need them, never forced.\n01€1.2k – 5.5k\nCorporate websites\nFrom a compact starter to a full corporate site — written for one niche, visible on Google and AI assistants, and editable by you.\nNext.js · SEO · Responsive\n02€4.5k – 15k\nE-commerce\nCatalogue, payments, shipping rules and order workflows handled end to end — then the whole store is handed to your team.\nStripe · Next.js · ERP sync\n03€8k – 40k+\nCustom web apps\nBooking, dispatch, quoting, client portals — the exact tool your business is currently running by hand in spreadsheets and chats.\nReact · Nest · Docker\n04€900 – 8k\nAI & automation\nLead qualification, multilingual replies, document intake, internal assistants — with a human approving the output.\nOpenAI · webhooks · CRM sync\n05€900 – 5.5k\nRedesign\nKeep the domain and the rankings, replace everything that loses enquiries. Audit first, fixed scope after.\nNext.js · SEO · Core Web Vitals\n06€80 – 350 / mo\nSupport\nHosting, updates, monitoring, backups, and security patches — plus a person who answers within the same working day.\nAWS · monitoring · 99.9% uptime\n02 / automation\nThe jobs nobody should still do by hand\nBeyond the enquiry pipeline above, three routines we automate most often. Each one runs with a human approving the output before anything reaches a client.\n01openai · multilingual\nMultilingual auto-reply\nIncoming enquiries are detected, translated and answered from your own templates, so no enquiry ever waits for someone who speaks that language.\nbefore\none language, delayed answers\nafter\nanswered in the sender’s language\n02photo scan · auto-filing\nDocument & invoice intake\nPhotographed invoices, delivery notes and job sheets are read, filed and pushed into your accounting tool — no one retypes a total again.\nmanual entry, month-end scramble\nfiled the moment it arrives\n03reviews · follow-up\nReview harvesting\nEvery completed job triggers a review request in the client’s language, timed for when satisfaction is highest — and routes unhappy replies to you privately first.\nreviews asked for by hand, rarely\nautomatic after each job\n03 / impact\nWhat digitalisation actually changes\ntypical project outcomes\n−70%\ntime spent re-typing enquiries between WhatsApp, email and the CRM\n<2min\nfirst response to a new lead, in the language it arrived in\n100%\nsenior engineering on every project — no junior hand-offs, no outsourced guesswork.\n0\nenquiries lost to a slow reply — no matter when they arrive, day, night, or weekend.\n04 / selected work\nProjects already live\nAll case studies ↗\nNora Vance\ntattoo art · USA\nPortfolio site for a Portland tattoo and visual artist: works gallery, ready-made designs, education section, blog and session booking.\nCosta Reformas\nrenovation · Spain\nLightweight, fast static site for a renovation contractor in Valencia: services, FAQ and free-estimate requests via WhatsApp, in English and Spanish.\nBizForum\nbusiness association · Poland\nWebsite for a national entrepreneurs' association with a members-only Resource Center — a searchable library of videos, guides, templates and analytics with type and category filters — and a Business School with participant accounts.\nLumen Line\nbeauty · Portugal\nSite for a beauty studio in Lisbon with a separate Pilates section: service catalogue the team updates themselves, blog and embedded online booking.\n05 / process\nFour steps, no discovery theatre\nMost clients hire us without meeting in person. Everything is written down: scope, price range, start date.\nday 1–2\nScope & price\nOne call, a WhatsApp thread, or email. Scope, price range and a start date in writing.\nweek 1\nStructure\nData model and sitemap mapped out first, before any screen gets designed.\nweek 2–4\nBuild in the open\nRegular updates as it’s built — screenshots and check-ins, not a surprise reveal at the end.\nlaunch\nHandover\nA finished project, ready to use — basic training and support if you need them.\n“A clean, functional site that really reflects our brand.”\nMark P. — Harbor Home Service\n“The booking feature works great, and it runs smoothly on mobile.”\nLena K. — Lumen Line\n“The structure is logical, the layout clean, and professional without being complex.”\nOlga S. — Northway Logistics\nFounder & lead engineer\n06 / agency\nReal engineering built to move businesses forward\nDigitalAgency is a digital agency built around engineering, not sales pitches. We design and build websites, web apps, and AI-driven automation for service businesses — using modern, production-grade technology, not templated shortcuts.\nWe work with ambitious businesses across markets and time zones, applying the same engineering standard to every project — so you get real results and stay ahead of the curve.\nContact our team <24h reply"
+  },
+  "tools": {
+    "check_robots": {
+      "found": true,
+      "blocksWholeSite": false,
+      "aiCrawlersBlocked": [],
+      "disallowForAll": [
+        "/admin",
+        "/api"
+      ],
+      "sitemaps": [
+        "https://digitalagency.test/sitemap.xml"
+      ]
+    },
+    "check_sitemap": {
+      "found": true,
+      "url": "https://digitalagency.test/sitemap.xml",
+      "listedInRobots": true,
+      "type": "urlset",
+      "urlCount": 44,
+      "newestLastmod": "2026-12-03T14:52:35.864Z"
+    },
+    "check_https": {
+      "certificateValid": true,
+      "certificateError": null,
+      "issuer": "Sectigo Limited",
+      "expires": "2027-03-19",
+      "daysLeft": 94,
+      "httpRedirectsToHttps": true
+    },
+    "check_speed": {
+      "measured": true,
+      "strategy": "mobile",
+      "performanceScore": 100,
+      "lab": {
+        "firstContentfulPaint": {
+          "value": "1.1 s",
+          "rating": "good"
+        },
+        "largestContentfulPaint": {
+          "value": "1.1 s",
+          "rating": "good"
+        },
+        "totalBlockingTime": {
+          "value": "0 ms",
+          "rating": "good"
+        },
+        "cumulativeLayoutShift": {
+          "value": "0",
+          "rating": "good"
+        },
+        "speedIndex": {
+          "value": "2.7 s",
+          "rating": "good"
+        }
+      },
+      "realUsers": null,
+      "biggestSavings": []
+    },
+    "load_inner_page": {
+      "https://digitalagency.test/es": {
+        "url": "https://digitalagency.test/es",
+        "status": 200,
+        "title": "DigitalAgency — Desarrollo web, IA y automatización para empresas de servicios",
+        "metaDescriptionLength": 163,
+        "h1Count": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Trabajo manual, convertido en sistemas."
+          },
+          {
+            "level": 2,
+            "text": "Seis módulos, precios transparentes"
+          },
+          {
+            "level": 3,
+            "text": "Webs corporativas"
+          },
+          {
+            "level": 3,
+            "text": "E-commerce"
+          },
+          {
+            "level": 3,
+            "text": "Aplicaciones web a medida"
+          },
+          {
+            "level": 3,
+            "text": "IA y automatización"
+          },
+          {
+            "level": 3,
+            "text": "Rediseño"
+          },
+          {
+            "level": 3,
+            "text": "Soporte"
+          },
+          {
+            "level": 2,
+            "text": "Las tareas que nadie debería seguir haciendo a mano"
+          },
+          {
+            "level": 3,
+            "text": "Respuesta automática multilingüe"
+          },
+          {
+            "level": 3,
+            "text": "Documentos y facturas"
+          },
+          {
+            "level": 3,
+            "text": "Recogida de reseñas"
+          }
+        ],
+        "contacts": {
+          "phone": false,
+          "email": true,
+          "whatsapp": true
+        },
+        "forms": 0,
+        "wordCount": 1036,
+        "text": "Desarrollo web / IA / automatización\nTrabajo manual,\nconvertido en\nsistemas.\nDigitalAgency construye la capa digital de las empresas de servicios: webs y tiendas que convierten, aplicaciones a medida que sustituyen tus hojas de cálculo, IA que responde en minutos y no en días, e integraciones que acaban con el copiar y pegar entre tus herramientas.\nConsigue tu auditoría gratuita Ver proyectos ↗\nFlujo de leadsAutomático: se ejecuta con cada consulta real.en marcha\n01\nLlega una consulta por WhatsApp\nsource: whatsapp_business\n✓\n02\nLa IA la lee y redacta una respuesta en el idioma del cliente\nopenai · language detected: de\n✓1.2s\n03\nEl presupuesto se crea automáticamente\nquote.generate · pdf attached\n✓0.6s\n04\nLa ficha del cliente se guarda automáticamente\ncrm.deal.create\n✓0.4s\n05\nTú apruebas y envías, desde el móvil\nhuman_in_the_loop: true\npasos manuales eliminados: 6respuesta: minutos, no días\nReact\nNext.js\nNest\nAWS\nOpenAI\nLaravel\nDocker\nStripe\nGoogle\nWhatsApp Business API\n01 / servicios\nSeis módulos, precios transparentes\nCada uno se entrega por separado o como parte de una hoja de ruta de digitalización más amplia. Alcance cerrado, precio cerrado: soporte y mantenimiento cuando los necesites, nunca impuestos.\n01€1.2k – 5.5k\nWebs corporativas\nDe una web básica a una corporativa completa: escrita para un nicho, visible en Google y en asistentes de IA, y editable por ti.\nNext.js · SEO · Responsive\n02€4.5k – 15k\nE-commerce\nCatálogo, pagos, reglas de envío y flujos de pedidos resueltos de principio a fin; después, la tienda completa pasa a tu equipo.\nStripe · Next.js · ERP sync\n03€8k – 40k+\nAplicaciones web a medida\nReservas, rutas, presupuestos, portales de clientes: la herramienta exacta que tu negocio hoy lleva a mano en hojas de cálculo y chats.\nReact · Nest · Docker\n04€900 – 8k\nIA y automatización\nCualificación de leads, respuestas multilingües, gestión de documentos, asistentes internos, siempre con una persona aprobando el resultado.\nOpenAI · webhooks · CRM sync\n05€1.5k – 5.5k\nRediseño\nMantén el dominio y el posicionamiento, y sustituye todo lo que te hace perder consultas. Primero auditoría, después alcance cerrado.\nNext.js · SEO · Core Web Vitals\n06€80 – 350 / mes\nSoporte\nHosting, actualizaciones, monitorización, copias de seguridad y parches de seguridad, y una persona que responde el mismo día laborable.\nAWS · monitorización · 99.9% uptime\n02 / automatización\nLas tareas que nadie debería seguir haciendo a mano\nAdemás del flujo de consultas de arriba, tres ru"
+      },
+      "https://digitalagency.test/capabilities": {
+        "url": "https://digitalagency.test/capabilities",
+        "status": 200,
+        "title": "Capabilities and pricing · DigitalAgency",
+        "metaDescriptionLength": 159,
+        "h1Count": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What we build, what it costs, where it stops."
+          },
+          {
+            "level": 2,
+            "text": "Corporate website development"
+          },
+          {
+            "level": 3,
+            "text": "Included"
+          },
+          {
+            "level": 3,
+            "text": "Not included"
+          },
+          {
+            "level": 2,
+            "text": "E-commerce store development"
+          },
+          {
+            "level": 2,
+            "text": "Custom web application development"
+          },
+          {
+            "level": 2,
+            "text": "AI and workflow automation"
+          },
+          {
+            "level": 2,
+            "text": "Website redesign and optimization"
+          },
+          {
+            "level": 2,
+            "text": "Maintenance and support"
+          },
+          {
+            "level": 2,
+            "text": "Tell us what you need built"
+          }
+        ],
+        "contacts": {
+          "phone": false,
+          "email": true,
+          "whatsapp": true
+        },
+        "forms": 0,
+        "wordCount": 990,
+        "text": "Capabilities / scope / pricing\nWhat we build, what it costs, where it stops.\nSix capabilities, each with the real scope, the real stack and a price range from our current price list. Every section also states what is not included, so the quote you get matches what you read here.\nGet your free project audit Start a project ↗\n01 / Corporate websites\nCorporate website development\nFor a service business that needs one clear site: what you do, who it is for, what it costs and how to reach you. A starter site covers the essentials in up to five pages and grows with you; a full corporate site runs to twelve. Both are written for one niche, structured so Google and AI assistants can understand and quote them, and editable by you after launch.\nRight for you if enquiries come mostly by phone and word of mouth today, and the site has to start earning them instead.\nfrom\n€1,200 – 5,500\nstarter\nup to 5 pages, from €1,200\ntimeline\n2 – 6 weeks\nstack\nNext.js or WordPress\nIncluded\nStructure and sitemap agreed before design starts\nUp to 12 pages designed and built (up to 5 on a starter site), responsive on every device\nSearch and AI visibility: titles, meta, structured data and sitemap, so Google and assistants like ChatGPT can find and quote you\nContact and enquiry forms, WhatsApp click-to-chat\nEditable content areas, so you change text yourself later\nLaunch on your domain, plus basic training on editing\nNot included\nCopywriting from scratch in every language — quoted separately\nPhotography, video and illustration\nOngoing SEO campaigns or paid advertising\nBooking, payments or client logins — that is 03, custom web apps\n02 / E-commerce\nE-commerce store development\nFor selling products online with real operational rules behind it: variants, stock, shipping zones, order statuses and payouts. Built so your team runs it daily without calling us.\nRight for you if you are moving off marketplaces or manual order-taking in chats, and orders now need to be traceable.\n€4,500 – 15,000\n6 – 12 weeks\nNext.js · Stripe · WooCommerce\nProduct catalogue with variants, stock and categories\nCheckout and card payments through Stripe\nShipping zones, rates and rules configured with you\nOrder workflow: statuses, notifications, invoices\nOptional sync with your ERP or stock system\nHandover with admin training for the whole store\nProduct photography and product copy\nTax and legal advice — we implement what your accountant specifies\nWarehouse, courier contracts and fulfilment operations\nMarketplace list"
+      },
+      "https://digitalagency.test/automation": {
+        "url": "https://digitalagency.test/automation",
+        "status": 200,
+        "title": "AI and workflow automation · DigitalAgency",
+        "metaDescriptionLength": 159,
+        "h1Count": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What we automate, and how it works."
+          },
+          {
+            "level": 2,
+            "text": "Six routines we automate most often"
+          },
+          {
+            "level": 3,
+            "text": "Lead intake & reply"
+          },
+          {
+            "level": 3,
+            "text": "Multilingual auto-reply"
+          },
+          {
+            "level": 3,
+            "text": "Quote generation"
+          },
+          {
+            "level": 3,
+            "text": "Document & invoice intake"
+          },
+          {
+            "level": 3,
+            "text": "Booking & CRM sync"
+          },
+          {
+            "level": 3,
+            "text": "Review harvesting"
+          },
+          {
+            "level": 2,
+            "text": "Ready integration or custom build — we say which"
+          },
+          {
+            "level": 3,
+            "text": "Connecting what already exists"
+          },
+          {
+            "level": 3,
+            "text": "Writing what does not exist"
+          },
+          {
+            "level": 2,
+            "text": "What automation changes in practice"
+          }
+        ],
+        "contacts": {
+          "phone": false,
+          "email": true,
+          "whatsapp": true
+        },
+        "forms": 0,
+        "wordCount": 1148,
+        "text": "Automation / AI / integrations\nWhat we automate, and how it works.\nAutomation at DigitalAgency means removing specific routines from your day: reading enquiries, drafting replies, creating quotes, filing invoices, keeping your calendar and CRM in sync. A person always approves what reaches a client.\nGet your free project audit Start a project ↗\n01 / what we automate\nSix routines we automate most often\nEach one is scoped on its own. Most clients start with one, see it work for a month, then add the next.\n01whatsapp · email\nLead intake & reply\nThe problem: enquiries arrive across WhatsApp, forms and email, and get answered whenever someone is free. Every message becomes a structured record with a drafted reply waiting for your approval.\nReady integration + custom logic\n02openai · multilingual\nMultilingual auto-reply\nThe problem: an enquiry in a language nobody in the office reads waits for a translator. Incoming messages are detected, translated and answered from your own templates, in the sender’s language.\nReady integration + your templates\n03quote · pdf\nQuote generation\nThe problem: every quote is rebuilt by hand from an old document, with prices that may be out of date. Quotes are generated from your current price rules as a PDF, ready to review and send.\nCustom logic on your pricing\n04photo scan · auto-filing\nDocument & invoice intake\nThe problem: invoices, delivery notes and job sheets pile up as photos and get typed in at month end. They are read on arrival, filed with the right client and job, and pushed to your accounting tool.\nReady OCR + custom filing rules\n05booking · crm sync\nBooking & CRM sync\nThe problem: the same appointment lives in a calendar, a spreadsheet and a chat, and one of them is always wrong. Bookings, deals and reminders stay in step across the tools you already pay for.\nReady integration where an API exists\n06reviews · follow-up\nReview harvesting\nThe problem: reviews are asked for by hand, rarely, and usually too late. Each completed job triggers a request in the client’s language, and unhappy replies route to you privately first.\nReady integration + custom timing\n02 / how it is built\nReady integration or custom build — we say which\nTwo different kinds of work sit behind the word “automation”, and they cost differently. You are told which one your case needs before any price is agreed.\nReady integration\nConnecting what already exists\nYour tools already have an interface for this: WhatsApp Business, Stripe, Google, a CRM with an open AP"
+      },
+      "https://digitalagency.test/work": {
+        "url": "https://digitalagency.test/work",
+        "status": 200,
+        "title": "Work — projects already live · DigitalAgency",
+        "metaDescriptionLength": 149,
+        "h1Count": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Every project we can show you."
+          },
+          {
+            "level": 2,
+            "text": "Ribera Obras y Reformas"
+          },
+          {
+            "level": 2,
+            "text": "Lumière Beauty Studio"
+          },
+          {
+            "level": 2,
+            "text": "Nora Vance"
+          },
+          {
+            "level": 2,
+            "text": "Costa Reformas"
+          },
+          {
+            "level": 2,
+            "text": "BizForum"
+          },
+          {
+            "level": 2,
+            "text": "Harbor Home Service"
+          },
+          {
+            "level": 2,
+            "text": "Lumen Line"
+          },
+          {
+            "level": 2,
+            "text": "Lagoon Guide"
+          },
+          {
+            "level": 2,
+            "text": "Sentinel Advisory"
+          },
+          {
+            "level": 2,
+            "text": "Northway Logistics"
+          },
+          {
+            "level": 2,
+            "text": "Brightline Digital"
+          }
+        ],
+        "contacts": {
+          "phone": false,
+          "email": true,
+          "whatsapp": true
+        },
+        "forms": 0,
+        "wordCount": 410,
+        "text": "Case studies / real client work\nEvery project we can show you.\nA short list, not a portfolio wall. Each entry states what was built, what it is built on, and the industry and country of the client. Hover a preview to scroll the full page.\nGet your free project audit Start a project ↗\nWhat you’ll see\nReal client work, not concept projects or mockups\nWhat we built and the business problem behind it\nResults only where they were actually measured\nAll11 Corporate websites9 Custom web apps2\nHTML/CSS\nRibera Obras y Reformas\nRenovation · Construction · Spain\nBilingual ES / EN website for a construction and renovation company in Valencia - renovations, pools, roofs and facades, before / after gallery and free quotes via WhatsApp.\nCorporate websites\nLumière Beauty Studio\nBeauty · Poland\nA site for a beauty studio in Warsaw, with a full services and price list (hair, nails, brows, lash and brow lamination, makeup), a filterable photo gallery, Google reviews, and phone booking.\nWordPress\nNora Vance\ntattoo art · USA\nPortfolio site for a Portland tattoo and visual artist: works gallery, ready-made designs, education section, blog and session booking.\nCosta Reformas\nrenovation · Spain\nLightweight, fast static site for a renovation contractor in Valencia: services, FAQ and free-estimate requests via WhatsApp, in English and Spanish.\nBizForum\nbusiness association · Poland\nWebsite for a national entrepreneurs' association with a members-only Resource Center — a searchable library of videos, guides, templates and analytics with type and category filters — and a Business School with participant accounts.\nCustom web apps\nHarbor Home Service\ncleaning · USA\nSite for a home cleaning company: services, publications and online booking requests.\nLumen Line\nbeauty · Portugal\nSite for a beauty studio in Lisbon with a separate Pilates section: service catalogue the team updates themselves, blog and embedded online booking.\nLagoon Guide\nlocal guide · Spain\nOur own bilingual guide to a coastal lagoon area: filterable directory of local services and specialists, area guide, news and events, with user accounts.\nSentinel Advisory\nsecurity consulting · Israel\nBilingual English/Hebrew site for a security consulting firm: services, company profile, news and enquiry forms. Client name changed for confidentiality.\nNorthway Logistics\nfreight · USA\nCorporate site for a trucking company with separate sections for drivers and for business clients, recruitment and dispatch services.\nBrightline"
+      },
+      "https://digitalagency.test/process": {
+        "url": "https://digitalagency.test/process",
+        "status": 200,
+        "title": "Process — how a project runs · DigitalAgency",
+        "metaDescriptionLength": 169,
+        "h1Count": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How a project actually runs."
+          },
+          {
+            "level": 2,
+            "text": "Scope & price"
+          },
+          {
+            "level": 3,
+            "text": "What happens"
+          },
+          {
+            "level": 3,
+            "text": "What we need from you"
+          },
+          {
+            "level": 2,
+            "text": "Structure"
+          },
+          {
+            "level": 2,
+            "text": "Build in the open"
+          },
+          {
+            "level": 2,
+            "text": "Handover"
+          },
+          {
+            "level": 2,
+            "text": "What it was like to work this way"
+          },
+          {
+            "level": 2,
+            "text": "Questions about working with us"
+          },
+          {
+            "level": 2,
+            "text": "Tell us what you need built"
+          }
+        ],
+        "contacts": {
+          "phone": false,
+          "email": true,
+          "whatsapp": true
+        },
+        "forms": 0,
+        "wordCount": 807,
+        "text": "Process / four steps / no discovery theatre\nHow a project actually runs.\nFour steps from first message to a finished project. Below, each one states what happens, what we need from you, and how long it usually takes. Most clients hire us without meeting in person.\nGet your free project audit Start a project ↗\nHow we talk during a project\nchannels\nCall · WhatsApp · email\nreply time\n<24h, working days\nupdates\nScreenshots & check-ins\nmeetings\nOptional, not required\nstep 01day 1–2\nScope & price\nOne call, a WhatsApp thread, or email — whichever suits you. We ask what the project has to do, who it is for, and what is not working today, then write it down.\nYou end this step with scope, a price range and a start date in writing. Nothing begins until you agree to all three.\nWhat happens\nA short conversation about the goal, not a sales presentation\nWe review your current site or tools, if you have them\nWritten scope, price range and start date sent to you\nWhat we need from you\nA rough idea of the outcome you want\nLinks to your current site, if one exists\nWhoever makes the final decision, in the thread\nstep 02week 1\nStructure\nData model and sitemap mapped out first, before any screen gets designed. We agree which pages exist, what each one is for, and what a visitor is meant to do on it.\nFinal content is filled into the approved design later, in step 3 — so you are never blocked waiting to write everything up front.\nSitemap and page purposes agreed with you\nData model and user roles defined for anything with logins\nIntegrations confirmed as possible before we rely on them\nYour service list and how you actually price it\nAny existing brand assets: logo, colours, fonts\nOne round of feedback on the structure, within a few days\nstep 03week 2–4\nBuild in the open\nDesign and development run together, with regular updates as it is built — screenshots and check-ins, not a surprise reveal at the end.\nContent is placed into the approved layouts here. You supply the real text and images, or approve what we draft from your material.\nPages designed and built to the agreed structure\nContent placed into the approved layouts\nTested on phones, tablets and desktop before it is shown as done\nText, photos and any documents for the pages\nAccess to the domain, hosting and any tools we integrate\nFeedback gathered into one list per round, not message by message\nstep 04launch\nHandover\nA finished project, ready to use — basic training and support if you need them. It goes live on your domain, u"
+      },
+      "https://digitalagency.test/agency": {
+        "url": "https://digitalagency.test/agency",
+        "status": 200,
+        "title": "Agency — engineering-led · DigitalAgency",
+        "metaDescriptionLength": 185,
+        "h1Count": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Real engineering built to move businesses forward"
+          },
+          {
+            "level": 2,
+            "text": "You talk to the engineer, not an account manager"
+          },
+          {
+            "level": 3,
+            "text": "Direct access"
+          },
+          {
+            "level": 3,
+            "text": "Decisions in writing"
+          },
+          {
+            "level": 3,
+            "text": "Production-grade by default"
+          },
+          {
+            "level": 2,
+            "text": "The stack we build on"
+          },
+          {
+            "level": 3,
+            "text": "In production today"
+          },
+          {
+            "level": 2,
+            "text": "Four steps, written down before we start"
+          },
+          {
+            "level": 2,
+            "text": "Questions about the agency"
+          },
+          {
+            "level": 2,
+            "text": "Tell us what you need built"
+          }
+        ],
+        "contacts": {
+          "phone": false,
+          "email": true,
+          "whatsapp": true
+        },
+        "forms": 0,
+        "wordCount": 508,
+        "text": "Agency / engineering-led\nReal engineering built to move businesses forward\nDigitalAgency is a digital agency built around engineering, not sales pitches. We design and build websites, web apps, and AI-driven automation for service businesses — using modern, production-grade technology, not templated shortcuts.\nWe work with ambitious businesses across markets and time zones, applying the same engineering standard to every project — so you get real results and stay ahead of the curve.\nGet your free project audit Start a project ↗\nFounder & lead engineer · 10+ years in the field\n01 / how we work\nYou talk to the engineer, not an account manager\nNo layer in between translating what you said into a ticket, and nothing important agreed in a call that nobody wrote down.\n01\nDirect access\nThe person answering your questions is the person building the project. Technical answers come back the same day, not after being relayed.\n02\nDecisions in writing\nScope, price and dates are confirmed in the thread. Everything agreed can be scrolled back to months later, by either side.\n03\nProduction-grade by default\nReal frameworks, real hosting, backups and monitoring — the same standard whether the project is a five-page site or a web application.\n02 / technology\nThe stack we build on\nOne set of tools we know deeply, rather than whatever is trending. It is chosen so a project can be maintained, extended and handed to another engineer without a rewrite.\nWhich of these a project uses is stated in the quote, along with what it will run on after launch.\nIn production today\nReact\nNext.js\nNest\nAWS\nOpenAI\nLaravel\nDocker\nStripe\nGoogle\nWhatsApp Business API\n03 / working together\nFour steps, written down before we start\nScope and price, structure, build in the open, handover. Each step states what happens, what we need from you and how long it takes.\nSee the full process ↗\n04 / faq\nQuestions about the agency\nWhat kind of agency is DigitalAgency?\nA digital agency built around engineering. We design and build websites, e-commerce stores, custom web applications, and AI-driven automation for service businesses, and we maintain what we build.\nWho will we actually be talking to?\nThe engineer responsible for your project — 10+ years in the field. There is no account manager relaying messages, and no handover to someone who was not part of the conversation.\nWhat technologies do you build with?\nReact, Next.js, Nest, Laravel, Docker and AWS, with Stripe, Google, OpenAI and the WhatsApp Business API for payment"
+      },
+      "https://digitalagency.test/blog": {
+        "url": "https://digitalagency.test/blog",
+        "status": 200,
+        "title": "Blog — practical notes · DigitalAgency",
+        "metaDescriptionLength": 152,
+        "h1Count": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What we’ve learned building for real businesses."
+          },
+          {
+            "level": 2,
+            "text": "Tell us what you need built"
+          }
+        ],
+        "contacts": {
+          "phone": false,
+          "email": true,
+          "whatsapp": true
+        },
+        "forms": 0,
+        "wordCount": 636,
+        "text": "Blog / practical notes\nWhat we’ve learned building for real businesses.\nPractical articles on websites, automation, e-commerce and custom software — based on the problems businesses actually face.\nGet your free project audit Start a project ↗\nWhat we write about\nWebsites\nWhat makes them work, convert and scale\nAutomation\nWhat is worth automating — and what isn’t\nCustom software\nWhen off-the-shelf tools stop being enough\nE-commerce\nBetter buying experiences and connected operations\nAll Websites Automation E-commerce Redesign Support\n03 Dec 2026How to write your website so AI assistants recommend itExcerpt: Google says AI answers rest on ordinary search, so there is no secret markup to add. Here is what the evidence supports, six steps to apply on a local business site, and a 30-minute test to check your work.Websites14 min\n29 Nov 2026A website audit you can do in one afternoon before 2027Most business owners check their website the way they check a parked car: a glance, no movement, so it must be fine. A site that looked good in 2024 can now be losing you customers in ways you only see when you look. This 10-point checklist takes about two hours and needs no technical knowledge.Websites8 min\n25 Nov 2026We already have enough customers. We don't need a websiteA full diary is a good problem to have. But a website isn't only for finding new customers: it saves time for the people already on their way to you.Websites10 min\n05 Nov 2026What a Business Loses When It Isn’t Properly Represented OnlineCustomers now find you in three places at once — website, social media, and your Google profile — and it only takes one telling a different story to lose them without ever knowing it. Here’s what each channel actually costs a business, backed by 2026 data.Websites8 min\n26 Oct 2026Is Your Website Invisible to ChatGPT and Gemini?More people now ask AI assistants for local recommendations: in one 2026 US survey, 45% had done so in the past year. Here is what actually decides who gets named, and what to check on your own site.Websites5 min\n02 Oct 2026What a business website actually costs in 2027Real numbers for Spain: what a starter site, a corporate site and an online store cost in 2027, where the money goes, what has changed and what should never be on your invoice.Websites5 min\n16 Sept 2026Small business websites in Valencia and Spain: where they stand in 2026Official INE data and what we see in local audits: how many Spanish and Valencian businesses have a website, why own"
+      },
+      "https://digitalagency.test/privacy-policy": {
+        "url": "https://digitalagency.test/privacy-policy",
+        "status": 200,
+        "title": "Privacy policy · DigitalAgency",
+        "metaDescriptionLength": 213,
+        "h1Count": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Privacy policy"
+          },
+          {
+            "level": 2,
+            "text": "01Data controller"
+          },
+          {
+            "level": 2,
+            "text": "02What data we collect"
+          },
+          {
+            "level": 2,
+            "text": "03Why we use it and on what legal basis"
+          },
+          {
+            "level": 2,
+            "text": "04How long we keep it"
+          },
+          {
+            "level": 2,
+            "text": "05Who we share it with"
+          },
+          {
+            "level": 2,
+            "text": "06International transfers"
+          },
+          {
+            "level": 2,
+            "text": "07Your rights"
+          },
+          {
+            "level": 2,
+            "text": "08Security"
+          },
+          {
+            "level": 2,
+            "text": "09Minors"
+          },
+          {
+            "level": 2,
+            "text": "10Changes to this policy"
+          },
+          {
+            "level": 2,
+            "text": "Tell us what you need built"
+          }
+        ],
+        "contacts": {
+          "phone": false,
+          "email": true,
+          "whatsapp": true
+        },
+        "forms": 0,
+        "wordCount": 928,
+        "text": "Legal / Privacy policy\nPrivacy policy\nThis policy explains what personal data DigitalAgency collects through this website, why, on what legal basis, how long it is kept and what rights you have. We collect as little as possible and never sell personal data.\nLast updated\nDecember 2026\n01Data controller\nThe controller of your personal data is DigitalAgency, a small company registered in Spain and based in Valencia. Contact for any privacy matter: contact@digitalagency.test.\nFull identification details of the controller are included in every proposal, contract and invoice and are provided on request to data subjects and public authorities with a legitimate interest.\n02What data we collect\nFree project audit form: the link to the website you want reviewed, your email address and the language of the page you used. To prepare the audit, our system automatically reads public pages of that website and runs technical checks on it (security certificate, sitemap, loading speed). To prevent abuse of the form, we also store an irreversible code (hash) generated from your IP address, not the address itself.\nMessages you send us by email or WhatsApp: your name, contact details and anything you choose to include in the message.\nClients: identification, contact and billing details needed to prepare proposals, contracts and invoices, and the information exchanged during the project.\nAnalytics, only if you accept analytics cookies: pages visited, approximate location (country/city), device and browser type, collected by Google Analytics in aggregated form.\nTechnical data: our hosting provider processes IP addresses and request logs to deliver the website and keep it secure.\nWe do not ask for special categories of data (health, beliefs, etc.). Please do not send them to us.\n03Why we use it and on what legal basis\nTo prepare and send the audit you requested and to reply to your messages — steps taken at your request before a possible contract (Art. 6(1)(b) GDPR).\nTo provide our services, manage the contract, invoice and collect payments — performance of a contract (Art. 6(1)(b) GDPR).\nTo keep accounting and tax records — legal obligation (Art. 6(1)(c) GDPR).\nTo measure the use of the website with Google Analytics — your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time.\nTo keep the website secure and prevent abuse of the forms — our legitimate interest (Art. 6(1)(f) GDPR).\nWe do not use your data for automated decision-making or"
+      },
+      "https://digitalagency.test/cookies-policy": {
+        "url": "https://digitalagency.test/cookies-policy",
+        "status": 200,
+        "title": "Cookies policy · DigitalAgency",
+        "metaDescriptionLength": 233,
+        "h1Count": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Cookies policy"
+          },
+          {
+            "level": 2,
+            "text": "01What cookies are"
+          },
+          {
+            "level": 2,
+            "text": "02Essential cookies"
+          },
+          {
+            "level": 2,
+            "text": "03Analytics cookies (only with your consent)"
+          },
+          {
+            "level": 2,
+            "text": "04Embedded services"
+          },
+          {
+            "level": 2,
+            "text": "05How to change your choice"
+          },
+          {
+            "level": 2,
+            "text": "06More information"
+          },
+          {
+            "level": 2,
+            "text": "Tell us what you need built"
+          }
+        ],
+        "contacts": {
+          "phone": false,
+          "email": true,
+          "whatsapp": true
+        },
+        "forms": 0,
+        "wordCount": 371,
+        "text": "Legal / Cookies policy\nCookies policy\nThis policy explains which cookies and similar technologies this website uses, what for and for how long. Only essential ones are used by default; analytics starts only after you accept it, and you can change your choice at any time.\nLast updated\nOctober 2026\n01What cookies are\nCookies are small text files a website stores in your browser. Similar technologies, such as local storage, work the same way. They can be first-party (set by this website) or third-party (set by another service), and session (deleted when you close the browser) or persistent.\n02Essential cookies\nNeeded for the website to work. They do not require consent and cannot be switched off:\nNEXT_LOCALE — first-party cookie that remembers the language you chose (English or Spanish). Session.\ndq_cookie_consent — local storage entry that remembers your cookie choice, so we do not ask again on every page. Kept until you change your choice or clear your browser data.\npayload-token — set only when an administrator signs in to the admin area. Not used for visitors.\n03Analytics cookies (only with your consent)\nIf you accept analytics, Google Analytics 4 (Google Ireland Ltd.) counts visits and shows which pages are read, in aggregate. Advertising features are disabled. Nothing from Google loads before you accept.\n_ga — distinguishes visitors. Third-party (Google). 2 years.\n_ga_<ID> — keeps the state of the session. Third-party (Google). 2 years.\nIf you withdraw consent, analytics stops and these cookies are removed.\n04Embedded services\nThis website does not currently embed third-party maps, videos or chat widgets. If we add them, they will load and set their own cookies only after you enable \"Embedded services\" in the cookie settings. Links to WhatsApp, LinkedIn or other platforms open their own sites, where their cookie policies apply.\n05How to change your choice\nUse the \"Cookie settings\" button on this page to accept or reject each category at any time. Changing your decision is as easy as giving it.\nYou can also block or delete cookies in your browser settings. If you block essential cookies, some parts of the website may not work properly.\n06More information\nFor how we handle personal data, see our Privacy policy. Questions about cookies: contact@digitalagency.test.\nCookie settings"
+      },
+      "https://digitalagency.test/terms-of-service": {
+        "url": "https://digitalagency.test/terms-of-service",
+        "status": 200,
+        "title": "Terms of service · DigitalAgency",
+        "metaDescriptionLength": 212,
+        "h1Count": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Terms of service"
+          },
+          {
+            "level": 2,
+            "text": "01Who we are"
+          },
+          {
+            "level": 2,
+            "text": "02Scope of these terms"
+          },
+          {
+            "level": 2,
+            "text": "03Projects and contracts"
+          },
+          {
+            "level": 2,
+            "text": "04Client responsibilities"
+          },
+          {
+            "level": 2,
+            "text": "05Risk disclaimer"
+          },
+          {
+            "level": 2,
+            "text": "06No warranties"
+          },
+          {
+            "level": 2,
+            "text": "07Limitation of liability"
+          },
+          {
+            "level": 2,
+            "text": "08Payments"
+          },
+          {
+            "level": 2,
+            "text": "09Intellectual property"
+          },
+          {
+            "level": 2,
+            "text": "10Confidentiality"
+          },
+          {
+            "level": 2,
+            "text": "11Use of this website"
+          }
+        ],
+        "contacts": {
+          "phone": false,
+          "email": true,
+          "whatsapp": true
+        },
+        "forms": 0,
+        "wordCount": 1318,
+        "text": "Legal / Terms of service\nTerms of service\nThese terms govern the use of this website and set out the general conditions under which DigitalAgency works. Every project is governed by its own written proposal or contract, which takes precedence over these terms.\nLast updated\nDecember 2026\n01Who we are\nDigitalAgency is a small company registered in Spain and based in Valencia. Contact: contact@digitalagency.test.\nIdentification and billing details (full legal name, tax identification number and fiscal address) are not published on this website. They are included in every proposal, contract and invoice, and are provided on request to clients, prospective clients and public authorities with a legitimate interest.\n02Scope of these terms\nThese terms apply to the use of this website. The provision of any service is governed by an individual written agreement — a signed contract or an accepted written proposal — between DigitalAgency and the client. If anything in these terms conflicts with that agreement, the agreement prevails.\nInformation on this website, including prices, timelines and descriptions of services, is general and indicative. It is not a binding offer. Prices and conditions become binding only when they are set out in a written proposal or contract accepted by both parties.\n03Projects and contracts\nThe scope, deliverables, timeline, price, payment terms and acceptance criteria of each project are defined in its written agreement. Anything not expressly listed there is outside the scope of the project.\nChanges to the scope, additional work or new requirements must be agreed in writing and may change the price and the timeline.\nTimelines depend on the client providing the information, content, access and feedback agreed in the contract on time. Delays on the client side extend the timeline accordingly.\n04Client responsibilities\nThe client is responsible for:\nproviding accurate, complete and lawful information, content and materials, and holding all the rights needed to use them (texts, images, logos, trademarks, data);\nthe legal compliance of its own business and website, including licences, permits, sector regulations, privacy and cookie notices, consent of its customers and its obligations as data controller under the GDPR;\nreviewing and approving deliverables, texts and automated outputs before they are published or used;\nkeeping its own accounts, passwords and access credentials secure, and keeping its own backups of b"
+      }
+    }
+  }
+}
